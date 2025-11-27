@@ -46,7 +46,7 @@ app.get('/todos/:id', (req, res) => {
     if (item) {
         res.status(200).json(item);
     } else {
-        res.status(404).json({ message: "Item not found" });
+        res.status(404).json({ message: "Item not " });
     }
 });
 
